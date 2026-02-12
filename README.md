@@ -41,14 +41,13 @@ When an emergency is detected, the system:
 
 ## (1) Clone Repository
 
-git clone https://github.com/yourusername/emergency-assistant.git
-cd emergency-assistant
+- git clone https://github.com/vaibhavagarwal46/Emergency-Assistant.git
+- cd emergency-assistant
 
 ## (2) Create Virtual Environment (Optional)
 
-
-python -m venv venv
-venv\Scripts\activate        # Windows
+- python -m venv venv
+- venv\Scripts\activate        # Windows
 
 source venv/bin/activate     # Mac/Linux
 
@@ -75,7 +74,6 @@ IF YOU CAN BUY THE PAID VERSION OF THIS THEN THAT WILL BENEFIT YOU
 - TWILIO_AUTH_TOKEN = "your_auth_token"
 - TWILIO_PHONE_NUMBER = "+xxxxxxxxxx"
 - EMERGENCY_CONTACT = "+XXXXXXXXXXXX"
-
 
 # How to Run the Project
 
